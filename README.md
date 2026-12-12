@@ -6,6 +6,8 @@
 
 ### Customer Segmentation & Product Recommendations in E-Commerce
 
+[![Live Dashboard](https://img.shields.io/badge/🚀_Live_Streamlit_Dashboard-Open_App-10B981?style=for-the-badge)](https://akshay-notfound-shopper-spectrum-app-vdbly0.streamlit.app/)
+
 [![Python](https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.65-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.9-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
@@ -29,6 +31,8 @@
 ---
 
 ## Overview
+
+> **Live Dashboard Output:** **[Shopper Spectrum Live App →](https://akshay-notfound-shopper-spectrum-app-vdbly0.streamlit.app/)**
 
 **Shopper Spectrum** is an end-to-end E-Commerce & Retail Analytics platform built on **541,909** raw online retail transactions (`392,692` cleaned records across `37` countries). It combines:
 
