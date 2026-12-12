@@ -1,0 +1,65 @@
+{
+  "transform": "log1p",
+  "segment_map": {
+    "0": "High-Value",
+    "3": "Regular",
+    "2": "Occasional",
+    "1": "At-Risk"
+  },
+  "segment_descriptions": {
+    "High-Value": "Regular, frequent, recent, and big spenders. Ideal for VIP loyalty rewards and early product launches.",
+    "Regular": "Steady purchasers with moderate spend and frequency. Ideal for upsell/cross-sell bundles.",
+    "Occasional": "Recent or sporadic buyers with low frequency and spend. Nurture with targeted follow-up offers.",
+    "At-Risk": "Haven't purchased in a long time with low frequency and spend. Target with win-back & reactivation campaigns."
+  },
+  "cluster_profiles": [
+    {
+      "Cluster": 0,
+      "CustomerCount": 713,
+      "RecencyMean": 12.171107994389901,
+      "RecencyMedian": 8.0,
+      "FrequencyMean": 13.751753155680225,
+      "FrequencyMedian": 10.0,
+      "MonetaryMean": 8088.018330995793,
+      "MonetaryMedian": 3722.82,
+      "Segment": "High-Value",
+      "Share (%)": 16.44
+    },
+    {
+      "Cluster": 1,
+      "CustomerCount": 1622,
+      "RecencyMean": 181.50678175092477,
+      "RecencyMedian": 174.5,
+      "FrequencyMean": 1.3168927250308262,
+      "FrequencyMedian": 1.0,
+      "MonetaryMean": 340.99862577065346,
+      "MonetaryMedian": 296.09000000000003,
+      "Segment": "At-Risk",
+      "Share (%)": 37.39
+    },
+    {
+      "Cluster": 2,
+      "CustomerCount": 837,
+      "RecencyMean": 17.698924731182796,
+      "RecencyMedian": 17.0,
+      "FrequencyMean": 2.192353643966547,
+      "FrequencyMedian": 2.0,
+      "MonetaryMean": 557.3226164874552,
+      "MonetaryMedian": 480.31,
+      "Segment": "Occasional",
+      "Share (%)": 19.29
+    },
+    {
+      "Cluster": 3,
+      "CustomerCount": 1166,
+      "RecencyMean": 71.63550600343054,
+      "RecencyMedian": 57.0,
+      "FrequencyMean": 4.078902229845626,
+      "FrequencyMedian": 4.0,
+      "MonetaryMean": 1801.7778927958834,
+      "MonetaryMedian": 1345.1999999999998,
+      "Segment": "Regular",
+      "Share (%)": 26.88
+    }
+  ]
+}

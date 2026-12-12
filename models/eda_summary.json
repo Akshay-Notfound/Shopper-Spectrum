@@ -1,0 +1,154 @@
+{
+  "raw_rows": 541909,
+  "cleaned_rows": 392692,
+  "unique_customers": 4338,
+  "unique_products": 3866,
+  "unique_invoices": 18532,
+  "unique_countries": 37,
+  "total_revenue": 8887208.89,
+  "date_min": "2022-12-01 08:26:00",
+  "date_max": "2023-12-09 12:50:00",
+  "silhouette_score": 0.3375,
+  "top_products": [
+    {
+      "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "TotalQuantity": 36706,
+      "TotalRevenue": 100392.1,
+      "OrderCount": 1971
+    },
+    {
+      "Description": "REGENCY CAKESTAND 3 TIER",
+      "TotalQuantity": 12374,
+      "TotalRevenue": 142264.75,
+      "OrderCount": 1703
+    },
+    {
+      "Description": "JUMBO BAG RED RETROSPOT",
+      "TotalQuantity": 46078,
+      "TotalRevenue": 85040.54000000001,
+      "OrderCount": 1600
+    },
+    {
+      "Description": "PARTY BUNTING",
+      "TotalQuantity": 15279,
+      "TotalRevenue": 68785.23000000001,
+      "OrderCount": 1379
+    },
+    {
+      "Description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "TotalQuantity": 35263,
+      "TotalRevenue": 56413.03,
+      "OrderCount": 1375
+    },
+    {
+      "Description": "LUNCH BAG RED RETROSPOT",
+      "TotalQuantity": 17576,
+      "TotalRevenue": 27868.8,
+      "OrderCount": 1288
+    },
+    {
+      "Description": "SET OF 3 CAKE TINS PANTRY DESIGN",
+      "TotalQuantity": 7010,
+      "TotalRevenue": 33298.3,
+      "OrderCount": 1146
+    },
+    {
+      "Description": "POSTAGE",
+      "TotalQuantity": 3120,
+      "TotalRevenue": 77803.96,
+      "OrderCount": 1099
+    },
+    {
+      "Description": "LUNCH BAG  BLACK SKULL.",
+      "TotalQuantity": 11246,
+      "TotalRevenue": 17950.3,
+      "OrderCount": 1052
+    },
+    {
+      "Description": "PACK OF 72 RETROSPOT CAKE CASES",
+      "TotalQuantity": 33670,
+      "TotalRevenue": 16381.880000000001,
+      "OrderCount": 1029
+    }
+  ],
+  "monthly_trends": [
+    {
+      "YearMonth": "2022-12",
+      "Revenue": 570422.73,
+      "Orders": 1400,
+      "ActiveCustomers": 885
+    },
+    {
+      "YearMonth": "2023-01",
+      "Revenue": 568101.31,
+      "Orders": 987,
+      "ActiveCustomers": 741
+    },
+    {
+      "YearMonth": "2023-02",
+      "Revenue": 446084.92,
+      "Orders": 997,
+      "ActiveCustomers": 758
+    },
+    {
+      "YearMonth": "2023-03",
+      "Revenue": 594081.76,
+      "Orders": 1321,
+      "ActiveCustomers": 974
+    },
+    {
+      "YearMonth": "2023-04",
+      "Revenue": 468374.331,
+      "Orders": 1149,
+      "ActiveCustomers": 856
+    },
+    {
+      "YearMonth": "2023-05",
+      "Revenue": 677355.15,
+      "Orders": 1555,
+      "ActiveCustomers": 1056
+    },
+    {
+      "YearMonth": "2023-06",
+      "Revenue": 660046.05,
+      "Orders": 1393,
+      "ActiveCustomers": 991
+    },
+    {
+      "YearMonth": "2023-07",
+      "Revenue": 598962.901,
+      "Orders": 1331,
+      "ActiveCustomers": 949
+    },
+    {
+      "YearMonth": "2023-08",
+      "Revenue": 644051.04,
+      "Orders": 1280,
+      "ActiveCustomers": 935
+    },
+    {
+      "YearMonth": "2023-09",
+      "Revenue": 950690.202,
+      "Orders": 1755,
+      "ActiveCustomers": 1266
+    },
+    {
+      "YearMonth": "2023-10",
+      "Revenue": 1035642.45,
+      "Orders": 1929,
+      "ActiveCustomers": 1364
+    },
+    {
+      "YearMonth": "2023-11",
+      "Revenue": 1156205.61,
+      "Orders": 2657,
+      "ActiveCustomers": 1664
+    },
+    {
+      "YearMonth": "2023-12",
+      "Revenue": 517190.44,
+      "Orders": 778,
+      "ActiveCustomers": 615
+    }
+  ]
+}
